@@ -1,0 +1,5 @@
+/* 全局样式。设计变量自己定，数值与 web/admin 对齐（08 附录）。 */
+page {
+  background: #0d1117;
+  color: #e6edf3;
+}

@@ -1,0 +1,4 @@
+.page {
+  padding: 48rpx 32rpx;
+  font-size: 32rpx;
+}
